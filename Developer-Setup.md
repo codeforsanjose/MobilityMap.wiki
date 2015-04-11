@@ -1,6 +1,7 @@
 ### Developers
 If you want to develop this project, make sure that you have a healthy knowledge of [Django](https://docs.djangoproject.com/en/1.8/intro/tutorial01/) and [PostGIS](http://postgis.net/).
 
+Cloning this repo and following the deployment instructions should be helpful.
 
 ### Old Instructions
 1. Get access to github and heroku
