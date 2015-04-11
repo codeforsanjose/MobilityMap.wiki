@@ -14,7 +14,7 @@ Reminder: These instructions try to be agnostic between CLI and GUI development 
 3. Change to the "src" directory within the repo.
 4. Copy project/local_settings.py.template to project/local_settings.py. (hint: "cp project/local_settings.py.template project/local_settings.py")
 4. Use the runserver command with manage.py using python. (hint: "python manage.py runserver")
-5. View the website in your browser at "localhost:8080". 
+5. View the website in your browser at "localhost:8000". 
 
 This will be lacking GIS data. You will need to configure postgis locally and in the src/project/local_settings.py file in order to use it. More details to come.
 
