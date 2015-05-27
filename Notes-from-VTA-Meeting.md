@@ -37,6 +37,5 @@ We might want to also have these things be logical prompts, meaning we only gath
 * How to get people to come back?
 
 ## CONGESTION MANAGEMENT
-
-## ELEVATOR:
+ELEVATOR:
 * “Wanna hear about a cool tool that allows people to engage each other about transportation while also giving transit authorities the opportunity to be part of it"
